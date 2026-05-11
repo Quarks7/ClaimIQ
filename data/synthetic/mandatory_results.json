@@ -1,0 +1,135 @@
+[
+  {
+    "claim_id": "CLM-2026-00142",
+    "payer_name": "Blue Cross Blue Shield",
+    "total_denied_amount": 4500.0,
+    "procedure_code": "99214",
+    "diagnosis_code": "UNKNOWN",
+    "root_cause": {
+      "root_cause": "The claim was denied because it was submitted after the payer's allowed timeframe for filing (Timely Filing). Furthermore, the claim was submitted with nearly all mandatory fields missing, including Member ID, Provider NPIs, and Diagnosis codes.",
+      "denial_category": "timely_filing",
+      "carc_interpretation": "The time limit for filing has expired.",
+      "rarc_interpretation": null,
+      "clinical_reasoning": "The payer applied CARC 29, which specifically denotes a failure to meet the timely filing deadline. While the exact submission date is not provided in the metadata, the service date is 2025-06-15 and the Claim ID (CLM-2026-...) suggests the claim was not processed until 2026, likely exceeding the standard 90-day or 180-day filing window for commercial payers. Additionally, the claim is fundamentally invalid as it lacks a Member ID, Billing Provider NPI, Rendering Provider NPI, and a Principal Diagnosis code, which are required for any claim adjudication.",
+      "responsible_party": "provider",
+      "supporting_evidence": [
+        "Primary CARC Code: 29",
+        "service_date_from: 2025-06-15",
+        "Member ID: None",
+        "billing_provider_npi: NULL/MISSING",
+        "rendering_provider_npi: NULL/MISSING",
+        "Principal Diagnosis: None"
+      ]
+    },
+    "recoverability": {
+      "verdict": "not_recoverable",
+      "confidence_score": 0.98,
+      "reasoning": "The claim was denied for CARC 29 (Timely Filing), and the timeline confirms the submission occurred well outside the standard BCBS filing window (Service Date 2025-06-15, processed in 2026). Furthermore, the claim was submitted without a Member ID, NPIs, or Diagnosis codes. Because the original submission was fundamentally invalid and lacked a Member ID, there is no 'clean' claim on record to support a timely filing appeal. Without proof of a prior timely submission of a valid claim, this denial cannot be overturned.",
+      "recommended_action": "Write off the $4,500.00 balance as a provider administrative loss. Perform an internal root cause analysis on the billing software or front-desk workflow to identify why a claim was generated without mandatory identifiers and held past the filing deadline.",
+      "appeal_strategy": null,
+      "priority": "low",
+      "estimated_recovery_probability": 0.02
+    },
+    "similar_claims": []
+  },
+  {
+    "claim_id": "CLM-2026-00287",
+    "payer_name": "Medicare Part B",
+    "total_denied_amount": 12800.0,
+    "procedure_code": "27447",
+    "diagnosis_code": "UNKNOWN",
+    "root_cause": {
+      "root_cause": "The claim was denied because it was submitted with nearly all mandatory administrative and clinical fields missing, including provider identifiers, member identification, and diagnosis codes.",
+      "denial_category": "missing_information",
+      "carc_interpretation": "Claim/service lacks information or has submission/billing error(s) which is needed for adjudication.",
+      "rarc_interpretation": "Service not payable other than under the home health benefit.",
+      "clinical_reasoning": "The claim for CPT 27447 (Total Knee Arthroplasty) failed basic front-end validation. Adjudication is impossible because the payer cannot identify the billing entity (missing billing_provider_npi), the performing clinician (missing rendering_provider_npi), or the patient (missing Member ID). Furthermore, the absence of a Principal Diagnosis code prevents any assessment of medical necessity for the surgical procedure. While the RARC N20 specifically mentions home health benefits, the primary CARC 16 and the provided data indicate a systemic failure to populate required 837 claim loops.",
+      "responsible_party": "provider",
+      "supporting_evidence": [
+        "billing_provider_npi: NULL/MISSING",
+        "rendering_provider_npi: NULL/MISSING",
+        "Member ID: None",
+        "Principal Diagnosis: None",
+        "place_of_service: NULL/MISSING"
+      ]
+    },
+    "recoverability": {
+      "verdict": "recoverable",
+      "confidence_score": 0.98,
+      "reasoning": "The claim was denied under CARC 16 due to missing mandatory administrative and clinical data, including provider NPIs, member identification, and diagnosis codes. These are technical submission errors rather than a denial based on medical necessity or policy exclusion. Since the missing information is available within the provider's records, the claim can be corrected and resubmitted for full adjudication.",
+      "recommended_action": "Update the claim record with the missing Billing Provider NPI, Rendering Provider NPI, Member ID, Principal Diagnosis code, and Place of Service, then resubmit as a corrected claim.",
+      "appeal_strategy": "Identify the correct patient and provider data from the electronic health record (EHR). Ensure the Principal Diagnosis code (e.g., M17.11 for unilateral primary osteoarthritis of right knee) is accurately mapped to support CPT 27447. Resubmit the claim to Medicare Part B as a 'Corrected Claim' (Claim Frequency Code 7) to avoid a duplicate denial. Verify that the resubmission occurs within the timely filing window from the date of service.",
+      "priority": "high",
+      "estimated_recovery_probability": 0.95
+    },
+    "similar_claims": []
+  },
+  {
+    "claim_id": "CLM-2026-00391",
+    "payer_name": "Aetna",
+    "total_denied_amount": 8200.0,
+    "procedure_code": "72148",
+    "diagnosis_code": "UNKNOWN",
+    "root_cause": {
+      "root_cause": "The claim was denied because it was submitted without any diagnosis codes to support the medical necessity of the MRI procedure (CPT 72148).",
+      "denial_category": "medical_necessity",
+      "carc_interpretation": "These are non-covered services because this is not deemed a 'medical necessity' by the payer.",
+      "rarc_interpretation": "This procedure code requires a medical necessity review. If documentation was not submitted with the claim, please submit it now.",
+      "clinical_reasoning": "The claim was submitted for a high-cost diagnostic imaging service (CPT 72148 - MRI Lumbar Spine) without any accompanying ICD-10 diagnosis codes. Payers utilize diagnosis codes to determine if a procedure meets their clinical policy guidelines for medical necessity. CARC 50 (Medical Necessity) combined with RARC N386 (Request for documentation/review) confirms that the payer could not validate the clinical need for the scan. Additionally, the claim is missing critical administrative data including all provider NPIs and names, indicating a systemic failure in the claim generation process.",
+      "responsible_party": "provider",
+      "supporting_evidence": [
+        "Principal Diagnosis: None",
+        "Secondary Diagnoses: []",
+        "Procedure: 72148",
+        "Primary CARC Code: 50",
+        "Primary RARC Code: N386",
+        "billing_provider_npi: NULL/MISSING",
+        "rendering_provider_npi: NULL/MISSING"
+      ]
+    },
+    "recoverability": {
+      "verdict": "recoverable",
+      "confidence_score": 0.95,
+      "reasoning": "The denial is primarily due to missing administrative and clinical data (ICD-10 codes and NPIs) rather than a definitive clinical rejection. The RARC N386 explicitly invites the submission of documentation for review. These are technical errors that can be rectified by updating the claim with the correct patient diagnosis and provider identifiers.",
+      "recommended_action": "Update the claim with the appropriate ICD-10 diagnosis codes and missing provider NPIs, then resubmit as a corrected claim with supporting clinical documentation.",
+      "appeal_strategy": "1. Review the patient's medical record for the date of service to identify the specific ICD-10 codes justifying the MRI (e.g., radiculopathy, chronic low back pain). 2. Populate the missing Billing and Rendering Provider NPI fields. 3. Submit a corrected claim (Frequency Code 7) to Aetna. 4. Attach the physician's order and clinical progress notes to the submission to satisfy the medical necessity review requested by RARC N386.",
+      "priority": "high",
+      "estimated_recovery_probability": 0.9
+    },
+    "similar_claims": []
+  },
+  {
+    "claim_id": "CLM-2026-00455",
+    "payer_name": "United Healthcare",
+    "total_denied_amount": 3200.0,
+    "procedure_code": "99213",
+    "diagnosis_code": "UNKNOWN",
+    "root_cause": {
+      "root_cause": "The claim was denied as a duplicate submission of a previously processed service for the same patient and date of service.",
+      "denial_category": "duplicate_claim",
+      "carc_interpretation": "Exact duplicate claim/service",
+      "rarc_interpretation": null,
+      "clinical_reasoning": "The payer (United Healthcare) identified this claim as a duplicate of a previously received and adjudicated claim for the same date of service (2026-01-10) and procedure code (99213). This is indicated by CARC 18. Furthermore, the claim submission data (837) is missing critical administrative and clinical elements such as Provider NPIs, Diagnosis codes, and Place of Service. While these omissions would typically trigger a 'missing information' denial, the payer's system first matched the core identifiers (Member ID, DOS, Procedure) to an existing record and rejected it as a duplicate. The lack of a claim frequency code (e.g., 7 for replacement) confirms this was not intended as a correction but was likely a redundant submission.",
+      "responsible_party": "provider",
+      "supporting_evidence": [
+        "Primary CARC Code: 18",
+        "service_date_from: 2026-01-10",
+        "Procedure: 99213",
+        "billing_provider_npi: NULL/MISSING",
+        "rendering_provider_npi: NULL/MISSING",
+        "Principal Diagnosis: None",
+        "claim_frequency: NULL/MISSING"
+      ]
+    },
+    "recoverability": {
+      "verdict": "recoverable",
+      "confidence_score": 0.9,
+      "reasoning": "The claim was denied as a duplicate (CARC 18) because it was submitted as an original claim for a service already present in the payer's system. However, the root cause analysis identifies that this submission was also missing mandatory administrative and clinical data (NPI, Diagnosis, POS). This suggests the provider was attempting to fix a previous rejection but failed to use the 'Corrected Claim' frequency code. This is a correctable billing error.",
+      "recommended_action": "Resubmit as a corrected claim (Frequency Code 7) with all missing data elements and the original claim reference number.",
+      "appeal_strategy": "1. Obtain the original claim number from the UHC portal for the DOS 2026-01-10. 2. Resubmit the claim with Frequency Code 7 (Replacement) in the CLM05-3 segment. 3. Include the original claim number in the REF*F8 segment (Loop 2300). 4. Ensure all missing fields (Billing NPI, Rendering NPI, Diagnosis Codes, and Place of Service) are correctly populated. 5. Verify the claim is accepted by the payer's front-end edits.",
+      "priority": "high",
+      "estimated_recovery_probability": 0.95
+    },
+    "similar_claims": []
+  }
+]

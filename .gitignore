@@ -1,0 +1,22 @@
+# API Keys and Secrets
+.env
+
+# Python Virtual Environment
+venv/
+env/
+ngboost_venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Results (optional, but good to keep local data clean)
+data/synthetic/evaluation_report.json
+data/synthetic/analysis_results.json
+data/synthetic/claims_dataset.json
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

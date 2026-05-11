@@ -1,0 +1,155 @@
+{
+  "total_claims_analyzed": 25,
+  "total_denied_amount": 92595.0,
+  "total_estimated_recoverable": 0.0,
+  "num_clusters": 8,
+  "clusters": [
+    {
+      "cluster_id": 5,
+      "label": "Medical Necessity - Blue Cross Blue Shield",
+      "claim_count": 3,
+      "total_denied_amount": 38400.0,
+      "common_carc_code": "50",
+      "common_payer": "Blue Cross Blue Shield",
+      "common_procedure_category": "27447",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 3,
+      "claim_ids": [
+        "CLM-2026-01015",
+        "CLM-2026-01018",
+        "CLM-2026-01028"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 1,
+      "label": "Missing Information - Cigna",
+      "claim_count": 1,
+      "total_denied_amount": 12800.0,
+      "common_carc_code": "16",
+      "common_payer": "Cigna",
+      "common_procedure_category": "27447",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 1,
+      "claim_ids": [
+        "CLM-2026-01017"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 7,
+      "label": "Missing Information - Medicare Part B",
+      "claim_count": 1,
+      "total_denied_amount": 12800.0,
+      "common_carc_code": "16",
+      "common_payer": "Medicare Part B",
+      "common_procedure_category": "27447",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 1,
+      "claim_ids": [
+        "CLM-2026-00287"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 4,
+      "label": "Medical Necessity - Aetna",
+      "claim_count": 2,
+      "total_denied_amount": 11400.0,
+      "common_carc_code": "50",
+      "common_payer": "Aetna",
+      "common_procedure_category": "72148",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 2,
+      "claim_ids": [
+        "CLM-2026-00391",
+        "CLM-2026-00455"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 6,
+      "label": "Missing Information - Medicare Part B",
+      "claim_count": 4,
+      "total_denied_amount": 11200.0,
+      "common_carc_code": "16",
+      "common_payer": "Medicare Part B",
+      "common_procedure_category": "70553",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 4,
+      "claim_ids": [
+        "CLM-2026-01016",
+        "CLM-2026-01019",
+        "CLM-2026-01024",
+        "CLM-2026-01031"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 2,
+      "label": "Timely Filing - Blue Cross Blue Shield",
+      "claim_count": 1,
+      "total_denied_amount": 4500.0,
+      "common_carc_code": "29",
+      "common_payer": "Blue Cross Blue Shield",
+      "common_procedure_category": "99214",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 1,
+      "claim_ids": [
+        "CLM-2026-00142"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 0,
+      "label": "Medical Necessity - Medicare Part B",
+      "claim_count": 10,
+      "total_denied_amount": 1175.0,
+      "common_carc_code": "50",
+      "common_payer": "Medicare Part B",
+      "common_procedure_category": "93000",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 10,
+      "claim_ids": [
+        "CLM-2026-01014",
+        "CLM-2026-01020",
+        "CLM-2026-01021",
+        "CLM-2026-01022",
+        "CLM-2026-01023",
+        "CLM-2026-01026",
+        "CLM-2026-01027",
+        "CLM-2026-01030",
+        "CLM-2026-01032",
+        "CLM-2026-01033"
+      ],
+      "batch_summary": null
+    },
+    {
+      "cluster_id": 3,
+      "label": "Missing Information - Blue Cross Blue Shield",
+      "claim_count": 3,
+      "total_denied_amount": 320.0,
+      "common_carc_code": "16",
+      "common_payer": "Blue Cross Blue Shield",
+      "common_procedure_category": "93000",
+      "recoverable_count": 0,
+      "not_recoverable_count": 0,
+      "needs_review_count": 3,
+      "claim_ids": [
+        "CLM-2026-01025",
+        "CLM-2026-01029",
+        "CLM-2026-01034"
+      ],
+      "batch_summary": null
+    }
+  ],
+  "highest_value_cluster_id": 5,
+  "generated_at": "2026-05-11T17:21:52.769337"
+}

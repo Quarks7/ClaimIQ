@@ -1,0 +1,1 @@
+# ClaimIQ Configuration Package

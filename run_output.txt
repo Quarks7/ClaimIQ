@@ -1,0 +1,160 @@
+/root/ngboost_venv/lib/python3.12/site-packages/langgraph/cache/base/__init__.py:8: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     ██████╗██╗      █████╗ ██╗███╗   ███╗██╗ ██████╗        ║
+║    ██╔════╝██║     ██╔══██╗██║████╗ ████║██║██╔═══██╗       ║
+║    ██║     ██║     ███████║██║██╔████╔██║██║██║   ██║       ║
+║    ██║     ██║     ██╔══██║██║██║╚██╔╝██║██║██║▄▄ ██║       ║
+║    ╚██████╗███████╗██║  ██║██║██║ ╚═╝ ██║██║╚██████╔╝       ║
+║     ╚═════╝╚══════╝╚═╝  ╚═╝╚═╝╚═╝   ╚═╝╚═╝ ╚══▀▀═╝       ║
+║                                                              ║
+║        AI-Powered Claim Denial Intelligence System           ║
+║                    Gabeo AI Assignment                       ║
+╚══════════════════════════════════════════════════════════════╝
+    
+
+  Loading existing dataset from /root/Assign/claimiq/data/synthetic/claims_dataset.json
+  Loaded 35 claims
+
+============================================================
+  STEP 2: Running AI Root Cause Analysis (LangGraph)
+============================================================
+
+ Processing 25 denied claims (skipping 10 paid claims)...
+
+  [1/25] Analyzing CLM-2026-00013... Traceback (most recent call last):
+  File "/root/Assign/claimiq/main.py", line 251, in <module>
+    main()
+  File "/root/Assign/claimiq/main.py", line 221, in main
+    results = step_analyze_claims(claims)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/Assign/claimiq/main.py", line 89, in step_analyze_claims
+    results = analyze_batch(claims, verbose=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/Assign/claimiq/src/agents/graph.py", line 257, in analyze_batch
+    result = analyze_single_claim(claim)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/Assign/claimiq/src/agents/graph.py", line 221, in analyze_single_claim
+    final_state = graph.invoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3365, in invoke
+    for chunk in self.stream(
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 2759, in stream
+    for _ in runner.tick(
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 167, in tick
+    run_with_retry(
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/Assign/claimiq/src/agents/graph.py", line 100, in node_analyze_root_cause
+    root_cause = analyze_root_cause(context_text)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/Assign/claimiq/src/agents/claim_analyzer.py", line 123, in analyze_root_cause
+    result: RootCauseAnalysis = structured_llm.invoke(messages)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 3213, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 5753, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 2559, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 472, in invoke
+    self.generate_prompt(
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1752, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1559, in generate
+    self._generate_with_cache(
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1899, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 3071, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/google/genai/models.py", line 6331, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/google/genai/models.py", line 4767, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 1605, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 1396, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/root/ngboost_venv/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 1374, in _request_once
+    response = self._httpx_client.send(httpx_request, stream=stream)  # type: ignore[union-attr]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ngboost_venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1233, in recv
+    return self.read(buflen)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1106, in read
+    return self._sslobj.read(len)
+           ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

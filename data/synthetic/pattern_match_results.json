@@ -1,0 +1,1603 @@
+[
+  {
+    "query_claim_id": "CLM-2026-00142",
+    "similar_paid_claims": [
+      {
+        "claim_id": "CLM-2026-01010",
+        "similarity_score": 0.8546,
+        "outcome": "paid",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "99214",
+        "denial_reason": null
+      }
+    ],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01015",
+        "similarity_score": 0.9682,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "27447",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01025",
+        "similarity_score": 0.9505,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01028",
+        "similarity_score": 0.9457,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.8358,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Blue Cross Blue Shield",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Blue Cross Blue Shield denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": true
+  },
+  {
+    "query_claim_id": "CLM-2026-00287",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01016",
+        "similarity_score": 0.9561,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01030",
+        "similarity_score": 0.949,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01021",
+        "similarity_score": 0.945,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01033",
+        "similarity_score": 0.9305,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01032",
+        "similarity_score": 0.9182,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-00391",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01014",
+        "similarity_score": 0.8209,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.8102,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01023",
+        "similarity_score": 0.81,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01027",
+        "similarity_score": 0.7955,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01020",
+        "similarity_score": 0.7955,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-00455",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.9433,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01031",
+        "similarity_score": 0.9066,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01027",
+        "similarity_score": 0.9054,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01034",
+        "similarity_score": 0.905,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01022",
+        "similarity_score": 0.8945,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01014",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01029",
+        "similarity_score": 0.9637,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01017",
+        "similarity_score": 0.9634,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01023",
+        "similarity_score": 0.9613,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01018",
+        "similarity_score": 0.9486,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01019",
+        "similarity_score": 0.9476,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Cigna",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 3,
+        "total_denied": 3,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 16 at a 100% rate (3 out of 3 claims)"
+      },
+      {
+        "payer_name": "Cigna",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01015",
+    "similar_paid_claims": [
+      {
+        "claim_id": "CLM-2026-01010",
+        "similarity_score": 0.8421,
+        "outcome": "paid",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "99214",
+        "denial_reason": null
+      },
+      {
+        "claim_id": "CLM-2026-01002",
+        "similarity_score": 0.8397,
+        "outcome": "paid",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "70553",
+        "denial_reason": null
+      }
+    ],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01028",
+        "similarity_score": 0.9724,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01025",
+        "similarity_score": 0.9718,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-00142",
+        "similarity_score": 0.9682,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "99214",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Blue Cross Blue Shield",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Blue Cross Blue Shield denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": true
+  },
+  {
+    "query_claim_id": "CLM-2026-01016",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-00287",
+        "similarity_score": 0.9561,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01032",
+        "similarity_score": 0.951,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01030",
+        "similarity_score": 0.9437,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01021",
+        "similarity_score": 0.93,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01033",
+        "similarity_score": 0.925,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01017",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01019",
+        "similarity_score": 0.9726,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01018",
+        "similarity_score": 0.9645,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01014",
+        "similarity_score": 0.9634,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01029",
+        "similarity_score": 0.9618,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01023",
+        "similarity_score": 0.9569,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Cigna",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 3,
+        "total_denied": 3,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 16 at a 100% rate (3 out of 3 claims)"
+      },
+      {
+        "payer_name": "Cigna",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01018",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01029",
+        "similarity_score": 0.976,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01017",
+        "similarity_score": 0.9645,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01023",
+        "similarity_score": 0.9552,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01014",
+        "similarity_score": 0.9486,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01019",
+        "similarity_score": 0.9472,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Cigna",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 3,
+        "total_denied": 3,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 16 at a 100% rate (3 out of 3 claims)"
+      },
+      {
+        "payer_name": "Cigna",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01019",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01017",
+        "similarity_score": 0.9726,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01023",
+        "similarity_score": 0.9679,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01014",
+        "similarity_score": 0.9476,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01018",
+        "similarity_score": 0.9472,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01029",
+        "similarity_score": 0.9446,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Cigna",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 3,
+        "total_denied": 3,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 16 at a 100% rate (3 out of 3 claims)"
+      },
+      {
+        "payer_name": "Cigna",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01020",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01022",
+        "similarity_score": 0.9855,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01024",
+        "similarity_score": 0.9474,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01034",
+        "similarity_score": 0.9435,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01027",
+        "similarity_score": 0.9075,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.8957,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Humana",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Humana",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01021",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01030",
+        "similarity_score": 0.9654,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00287",
+        "similarity_score": 0.945,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01033",
+        "similarity_score": 0.9412,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01032",
+        "similarity_score": 0.939,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01016",
+        "similarity_score": 0.93,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01022",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01020",
+        "similarity_score": 0.9855,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01034",
+        "similarity_score": 0.9623,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01024",
+        "similarity_score": 0.9427,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.905,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01027",
+        "similarity_score": 0.8972,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Humana",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Humana",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01023",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01019",
+        "similarity_score": 0.9679,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01014",
+        "similarity_score": 0.9613,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01017",
+        "similarity_score": 0.9569,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01018",
+        "similarity_score": 0.9552,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01029",
+        "similarity_score": 0.9502,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Cigna",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 3,
+        "total_denied": 3,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 16 at a 100% rate (3 out of 3 claims)"
+      },
+      {
+        "payer_name": "Cigna",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01024",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01034",
+        "similarity_score": 0.9678,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01020",
+        "similarity_score": 0.9474,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01022",
+        "similarity_score": 0.9427,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.8895,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00455",
+        "similarity_score": 0.8762,
+        "outcome": "denied",
+        "payer_name": "United Healthcare",
+        "procedure_code": "99213",
+        "denial_reason": "18"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Humana",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Humana",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01025",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01015",
+        "similarity_score": 0.9718,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "27447",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01028",
+        "similarity_score": 0.9682,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00142",
+        "similarity_score": 0.9505,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "99214",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.8534,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01031",
+        "similarity_score": 0.8477,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Blue Cross Blue Shield",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Blue Cross Blue Shield denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01026",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01031",
+        "similarity_score": 0.9434,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-00455",
+        "similarity_score": 0.9433,
+        "outcome": "denied",
+        "payer_name": "United Healthcare",
+        "procedure_code": "99213",
+        "denial_reason": "18"
+      },
+      {
+        "claim_id": "CLM-2026-01027",
+        "similarity_score": 0.9364,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01034",
+        "similarity_score": 0.9061,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01022",
+        "similarity_score": 0.905,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01027",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01031",
+        "similarity_score": 0.9642,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.9364,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01020",
+        "similarity_score": 0.9075,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00455",
+        "similarity_score": 0.9054,
+        "outcome": "denied",
+        "payer_name": "United Healthcare",
+        "procedure_code": "99213",
+        "denial_reason": "18"
+      },
+      {
+        "claim_id": "CLM-2026-01032",
+        "similarity_score": 0.9047,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01028",
+    "similar_paid_claims": [
+      {
+        "claim_id": "CLM-2026-01002",
+        "similarity_score": 0.8656,
+        "outcome": "paid",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "70553",
+        "denial_reason": null
+      },
+      {
+        "claim_id": "CLM-2026-01010",
+        "similarity_score": 0.859,
+        "outcome": "paid",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "99214",
+        "denial_reason": null
+      }
+    ],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01015",
+        "similarity_score": 0.9724,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "27447",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01025",
+        "similarity_score": 0.9682,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "93000",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-00142",
+        "similarity_score": 0.9457,
+        "outcome": "denied",
+        "payer_name": "Blue Cross Blue Shield",
+        "procedure_code": "99214",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Blue Cross Blue Shield",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Blue Cross Blue Shield denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": true
+  },
+  {
+    "query_claim_id": "CLM-2026-01029",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01018",
+        "similarity_score": 0.976,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01014",
+        "similarity_score": 0.9637,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01017",
+        "similarity_score": 0.9618,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01023",
+        "similarity_score": 0.9502,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01019",
+        "similarity_score": 0.9446,
+        "outcome": "denied",
+        "payer_name": "Cigna",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Cigna",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 3,
+        "total_denied": 3,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 16 at a 100% rate (3 out of 3 claims)"
+      },
+      {
+        "payer_name": "Cigna",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Cigna denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01030",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01033",
+        "similarity_score": 0.9671,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01021",
+        "similarity_score": 0.9654,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00287",
+        "similarity_score": 0.949,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01016",
+        "similarity_score": 0.9437,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01032",
+        "similarity_score": 0.9349,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01031",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01027",
+        "similarity_score": 0.9642,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.9434,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00455",
+        "similarity_score": 0.9066,
+        "outcome": "denied",
+        "payer_name": "United Healthcare",
+        "procedure_code": "99213",
+        "denial_reason": "18"
+      },
+      {
+        "claim_id": "CLM-2026-01016",
+        "similarity_score": 0.8929,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01020",
+        "similarity_score": 0.8905,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      }
+    ],
+    "payer_patterns": [],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01032",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01016",
+        "similarity_score": 0.951,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01033",
+        "similarity_score": 0.9484,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01021",
+        "similarity_score": 0.939,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01030",
+        "similarity_score": 0.9349,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00287",
+        "similarity_score": 0.9182,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01033",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01030",
+        "similarity_score": 0.9671,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01032",
+        "similarity_score": 0.9484,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "29"
+      },
+      {
+        "claim_id": "CLM-2026-01021",
+        "similarity_score": 0.9412,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00287",
+        "similarity_score": 0.9305,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "27447",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01016",
+        "similarity_score": 0.925,
+        "outcome": "denied",
+        "payer_name": "Medicare Part B",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Medicare Part B",
+        "carc_code": "29",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Medicare Part B denies claims with CARC 29 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  },
+  {
+    "query_claim_id": "CLM-2026-01034",
+    "similar_paid_claims": [],
+    "similar_denied_claims": [
+      {
+        "claim_id": "CLM-2026-01024",
+        "similarity_score": 0.9678,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "70553",
+        "denial_reason": "16"
+      },
+      {
+        "claim_id": "CLM-2026-01022",
+        "similarity_score": 0.9623,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01020",
+        "similarity_score": 0.9435,
+        "outcome": "denied",
+        "payer_name": "Humana",
+        "procedure_code": "93000",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-01026",
+        "similarity_score": 0.9061,
+        "outcome": "denied",
+        "payer_name": "UnitedHealthcare",
+        "procedure_code": "99213",
+        "denial_reason": "50"
+      },
+      {
+        "claim_id": "CLM-2026-00455",
+        "similarity_score": 0.905,
+        "outcome": "denied",
+        "payer_name": "United Healthcare",
+        "procedure_code": "99213",
+        "denial_reason": "18"
+      }
+    ],
+    "payer_patterns": [
+      {
+        "payer_name": "Humana",
+        "carc_code": "50",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 50 at a 100% rate (2 out of 2 claims)"
+      },
+      {
+        "payer_name": "Humana",
+        "carc_code": "16",
+        "denial_rate": 1.0,
+        "total_claims_analyzed": 2,
+        "total_denied": 2,
+        "total_paid": 0,
+        "pattern_description": "Humana denies claims with CARC 16 at a 100% rate (2 out of 2 claims)"
+      }
+    ],
+    "recovery_precedent_exists": false
+  }
+]

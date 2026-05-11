@@ -1,0 +1,187 @@
+[
+  {
+    "claim_id": "CLM-2026-00142",
+    "ground_truth_category": "timely_filing",
+    "ground_truth_recoverable": false,
+    "edi_837": {
+      "claim_number": "CLM-2026-00142",
+      "total_amount": 4500.0,
+      "payer_name": "Blue Cross Blue Shield",
+      "payer_id": "BCBS-IL",
+      "insurance_type": "Commercial",
+      "service_date_from": "2025-06-15",
+      "ec_PrincipalDiagnosis": "J06.9",
+      "ec_BillProvNPI": "1234567890",
+      "ec_DelayReasonCode": "",
+      "ec_ClaimFrequency": "1",
+      "ec_SubscriberID": "XYZ123456",
+      "service_lines": [
+        {
+          "procedure_code": "99214",
+          "charged_amount": 4500.0,
+          "service_date": "2025-06-15"
+        }
+      ]
+    },
+    "edi_835": {
+      "claim_id": "CLM-2026-00142",
+      "claim_status": "denied",
+      "total_charged": 4500.0,
+      "total_paid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "pc_ReceivedDate": "2026-03-20",
+      "statement_begin": "2025-06-15",
+      "statement_end": "2025-06-15",
+      "service_lines": [
+        {
+          "procedure_code": "99214",
+          "charged_amount": 4500.0,
+          "paid_amount": 0.0,
+          "adjustments": [
+            {
+              "adjustment_group": "CO",
+              "adjustment_reason_code": "29",
+              "adjustment_amount": 4500.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CLM-2026-00287",
+    "ground_truth_category": "missing_information",
+    "ground_truth_recoverable": true,
+    "edi_837": {
+      "claim_number": "CLM-2026-00287",
+      "total_amount": 12800.0,
+      "payer_name": "Medicare Part B",
+      "insurance_type": "Medicare",
+      "service_date_from": "2026-01-08",
+      "ec_PrincipalDiagnosis": "M17.11",
+      "ec_PriorAuthorization": "AUTH-998877",
+      "ec_BillProvNPI": "9876543210",
+      "ec_TypeOfBill": "131",
+      "ec_ClaimFrequency": "1",
+      "service_lines": [
+        {
+          "procedure_code": "27447",
+          "charged_amount": 12800.0,
+          "service_date": "2026-01-08"
+        }
+      ]
+    },
+    "edi_835": {
+      "claim_id": "CLM-2026-00287",
+      "claim_status": "denied",
+      "total_charged": 12800.0,
+      "total_paid": 0.0,
+      "pc_InsuranceType": "Medicare",
+      "pc_ReceivedDate": "2026-02-10",
+      "service_lines": [
+        {
+          "procedure_code": "27447",
+          "charged_amount": 12800.0,
+          "paid_amount": 0.0,
+          "adjustments": [
+            {
+              "adjustment_group": "CO",
+              "adjustment_reason_code": "16",
+              "adjustment_amount": 12800.0,
+              "remark_codes": "N20"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CLM-2026-00391",
+    "ground_truth_category": "medical_necessity",
+    "ground_truth_recoverable": null,
+    "edi_837": {
+      "claim_number": "CLM-2026-00391",
+      "total_amount": 8200.0,
+      "payer_name": "Aetna",
+      "insurance_type": "Commercial",
+      "service_date_from": "2026-02-20",
+      "ec_PrincipalDiagnosis": "M54.5",
+      "ec_Diag2": "M51.16",
+      "ec_PriorAuthorization": "",
+      "ec_BillProvNPI": "5678901234",
+      "ec_RendProvSpecialty": "Radiology",
+      "service_lines": [
+        {
+          "procedure_code": "72148",
+          "charged_amount": 8200.0,
+          "service_date": "2026-02-20"
+        }
+      ]
+    },
+    "edi_835": {
+      "claim_id": "CLM-2026-00391",
+      "claim_status": "denied",
+      "total_charged": 8200.0,
+      "total_paid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "service_lines": [
+        {
+          "procedure_code": "72148",
+          "charged_amount": 8200.0,
+          "paid_amount": 0.0,
+          "adjustments": [
+            {
+              "adjustment_group": "CO",
+              "adjustment_reason_code": "50",
+              "adjustment_amount": 8200.0,
+              "remark_codes": "N386"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CLM-2026-00455",
+    "ground_truth_category": "duplicate_claim",
+    "ground_truth_recoverable": false,
+    "edi_837": {
+      "claim_number": "CLM-2026-00455",
+      "total_amount": 3200.0,
+      "payer_name": "United Healthcare",
+      "insurance_type": "Commercial",
+      "service_date_from": "2026-01-10",
+      "ec_ClaimFrequency": "1",
+      "ec_PrincipalDiagnosis": "J20.9",
+      "ec_BillProvNPI": "1234567890",
+      "service_lines": [
+        {
+          "procedure_code": "99213",
+          "charged_amount": 3200.0,
+          "service_date": "2026-01-10"
+        }
+      ]
+    },
+    "edi_835": {
+      "claim_id": "CLM-2026-00455",
+      "claim_status": "denied",
+      "total_charged": 3200.0,
+      "total_paid": 0.0,
+      "pc_InsuranceType": "Commercial",
+      "service_lines": [
+        {
+          "procedure_code": "99213",
+          "charged_amount": 3200.0,
+          "paid_amount": 0.0,
+          "adjustments": [
+            {
+              "adjustment_group": "CO",
+              "adjustment_reason_code": "18",
+              "adjustment_amount": 3200.0
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
